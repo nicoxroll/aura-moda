@@ -1,12 +1,12 @@
 import { NavItem, CollectionItem, ServiceStep, Testimonial, TimelineItem, RunwayItem } from './types';
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: 'Inicio', href: '/#hero' },
-  { label: 'Pasarela', href: '/#runway' },
-  { label: 'Campaña', href: '/#campaign' },
-  { label: 'Colección', href: '/collection' },
-  { label: 'Legado', href: '/#timeline' },
-  { label: 'Contacto', href: '/#contact' },
+  { label: 'Inicio', href: '#hero' },
+  { label: 'Pasarela', href: '#runway' },
+  { label: 'Campaña', href: '#campaign' },
+  { label: 'Colección', href: '#collection' },
+  { label: 'Legado', href: '#timeline' },
+  { label: 'Contacto', href: '#contact' },
 ];
 
 export const COLLECTION: CollectionItem[] = [
@@ -14,43 +14,25 @@ export const COLLECTION: CollectionItem[] = [
     id: 1,
     title: "Seda Nocturna",
     category: "Gala",
-    imageUrl: "/images/2916814.jpg",
+    imageUrl: "https://images.pexels.com/photos/2916814/pexels-photo-2916814.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 2,
     title: "Brisa de Verano",
     category: "Casual Chic",
-    imageUrl: "/images/1536619.jpg",
+    imageUrl: "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 3,
     title: "Estructura Urbana",
     category: "Sastrería",
-    imageUrl: "/images/2065195.jpg",
+    imageUrl: "https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 4,
     title: "Velo de Novia",
     category: "Nuptial",
-    imageUrl: "/images/2235071.jpg",
-  },
-  {
-    id: 5,
-    title: "Esencia Minimalista",
-    category: "Prêt-à-porter",
-    imageUrl: "/images/6069816.jpg",
-  },
-  {
-    id: 6,
-    title: "Contrastes",
-    category: "Editorial",
-    imageUrl: "/images/19248045.jpg",
-  },
-  {
-    id: 7,
-    title: "Invierno Cálido",
-    category: "Abrigos",
-    imageUrl: "/images/19401642.jpg",
+    imageUrl: "https://images.pexels.com/photos/2235071/pexels-photo-2235071.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
 ];
 
