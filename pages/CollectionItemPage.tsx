@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, Share2, Heart, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowLeft, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { COLLECTION } from '../constants';
 
 const CollectionItemPage: React.FC = () => {
@@ -95,15 +95,6 @@ const CollectionItemPage: React.FC = () => {
               Volver
             </span>
           </button>
-          
-          <div className="flex gap-4">
-            <button className="text-white hover:text-aura-gold transition-colors">
-              <Share2 size={24} />
-            </button>
-            <button className="text-white hover:text-aura-gold transition-colors">
-              <Heart size={24} />
-            </button>
-          </div>
         </div>
 
         {/* Hero Content */}
